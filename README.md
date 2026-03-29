@@ -76,11 +76,10 @@ The analysis was performed using Python (Pandas, NumPy) and visualized using Pow
 Ecommerce-Sales-Dashboard/
 │
 ├── analysis.py
-├── cleaned_data.csv
 ├── dashboard.pbix
 └── README.md
 ```
-
+Dataset source: Kaggle - Online Retail Dataset
 ---
 
 ## 🚀 Key Insights
@@ -99,12 +98,6 @@ Ecommerce-Sales-Dashboard/
 * Building interactive dashboards in Power BI
 * Translating data into business insights
 
----
-
-## 🗣️ How to Explain This Project (Interview)
-
-“I worked on an end-to-end e-commerce sales analysis project.
-I cleaned and analyzed transaction data using Python, created revenue metrics, and built a Power BI dashboard to visualize trends, top products, and country-wise performance.”
 
 ---
 
